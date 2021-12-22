@@ -7,5 +7,3 @@ Open the "BellApp-1.0.msi" file. It will now install the application to your com
 Click on the Start button and search for "BellApp". If the application was successfully installed, it will appear in the search results.
 
 ![](https://github.com/space-ninja-x/The-Bell-App/blob/main/Screenshots/Installing.gif)
-
-NOTE: When downloading the Windows installer, you might get a warning saying that the file may harm your computer. You might also get a similar warning from Windows Security when installing. As far as my development goes, there are no issues. However, the choice is entirely up to you.
