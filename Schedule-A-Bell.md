@@ -14,7 +14,7 @@ To view the details of a bell simply double click on it in the table.
 ![](https://github.com/space-ninja-x/The-Bell-App/blob/main/Screenshots/Screenshot%202021-12-22%20164227.png)
 
 Notice the status? Each bell has only 4 statuses: 
-1. RUNNING- when the current time is within the range of the set start and end times
+1. RUNNING - when the current time is within the range of the set start and end times
 2. STOPPED - when the current time is not within the range of the set start and end times
 3. PAUSED - when the user has chosen to pause a running bell
 4. INTERRUPTED - when the audio file of the scheduled bell is missing
