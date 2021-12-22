@@ -1,6 +1,6 @@
 Download the installer for Windows [here](https://drive.google.com/file/d/1od9eRTVmAI4sleBtNstq7DpctqraZOP_/view). 
 
-Once downloaded, navigate to the folder in your computer you saved the installer to (eg: C:\Users\Admin\Downloads) or simple search for "BellApp-1.0.msi".
+Once downloaded, navigate to the folder in your computer you saved the installer to (eg: C:\Users\Admin\Downloads) or simply search for "BellApp-1.0.msi".
 
 Open the "BellApp-1.0.msi" file. It will now install the application to your computer. There will be no message stating that the application was successfully installed, instead the installer will simply close once done.
 
