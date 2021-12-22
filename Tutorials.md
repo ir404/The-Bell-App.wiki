@@ -1,1 +1,0 @@
-## [Overview] (https://github.com/space-ninja-x/The-Bell-App/wiki/Overview)
