@@ -1,4 +1,4 @@
-Download the installer for Windows [here](https://drive.google.com/file/d/1iiZIflCjl5TTeVtQlCKU8XIYT8z9VT_O/view?usp=sharing. 
+Download the installer for Windows [here](https://drive.google.com/file/d/1i8WbXnZy4gwayr8wZWLNNnmycmr9nizU/view?usp=sharing).
 
 Once downloaded, navigate to the folder in your computer you saved the installer to (eg: C:\Users\Admin\Downloads) or simply search for "BellApp-1.0.msi".
 
