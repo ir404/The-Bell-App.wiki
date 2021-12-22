@@ -1,1 +1,0 @@
-The application allows a scheduled bell to be rung on a particular day every week or on just weekdays.
