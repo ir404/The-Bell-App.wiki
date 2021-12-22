@@ -1,0 +1,1 @@
+NOTE: When downloading the Windows installer, you might get a warning saying that the file may harm your computer. You might also get a similar warning from Windows Security when installing. As far as my development goes, there are no issues. However, the choice is entirely up to you
