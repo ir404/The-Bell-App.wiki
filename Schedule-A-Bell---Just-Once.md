@@ -1,0 +1,1 @@
+To schedule a bell to be rung just one time, do the following:
