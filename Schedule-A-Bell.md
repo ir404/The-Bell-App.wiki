@@ -19,4 +19,5 @@ Notice the status? Each bell has only 4 statuses:
 3. PAUSED - when the user has chosen to pause a running bell
 4. INTERRUPTED - when the audio file of the scheduled bell is missing
 
-That's all, folks!
+That's all, folks. Happy to help!
+:)
