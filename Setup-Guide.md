@@ -4,6 +4,6 @@ Once downloaded, navigate to the folder in your computer you saved the installer
 
 Open the "TheBellApp-1.1.0.msi" file. It will now install the application to your computer. There will be no message stating that the application was successfully installed, instead the installer will simply close once done.
 
-Click on the Start button and search for "TheBellApp". If the application is not shown in your search results, navigate to "C:\Program Files\TheBellApp-1.1.0" and open the file "TheBellApp-1.1.0.exe".
-
 ![](https://github.com/imran-2003/The-Bell-App/blob/version1.0.0/Screenshots/Installing.gif)
+
+Click on the Start button and search for "TheBellApp". If the application is not shown in your search results, navigate to "C:\Program Files\TheBellApp-1.1.0" and open the file "TheBellApp-1.1.0.exe".
