@@ -6,4 +6,4 @@ Open the "TheBellApp-1.1.0.msi" file. It will now install the application to you
 
 ![](https://github.com/imran-2003/The-Bell-App/blob/version1.0.0/Screenshots/Installing.gif)
 
-Click on the Start button and search for "TheBellApp". If the application is not shown in your search results, navigate to "C:\Program Files\TheBellApp-1.1.0" and open the file "TheBellApp-1.1.0.exe".
+Once installed, click on the Start button and search for "TheBellApp". If the application is not shown in your search results, navigate to "C:\Program Files\TheBellApp-1.1.0" and open the file "TheBellApp-1.1.0.exe".
