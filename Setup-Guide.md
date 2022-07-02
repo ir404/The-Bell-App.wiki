@@ -1,9 +1,9 @@
-Download the installer for Windows [here](https://drive.google.com/file/d/1Jx3FvsaSV9HER9Ba7W-NmnzPGvu4QxYm/view?usp=sharing).
+Download the Windows installer for the latest version (v1.1.0) [here](https://drive.google.com/file/d/1VWsGlfR1uAG4j5ywemoWEFT3_TxbBUMZ/view).
 
-Once downloaded, navigate to the folder in your computer you saved the installer to (eg: C:\Users\Admin\Downloads) or simply search for "BellApp-1.0.msi".
+Once downloaded, navigate to the folder in your computer you saved the installer to (eg: C:\Users\Admin\Downloads) or simply search for "TheBellApp-1.1.0.msi".
 
-Open the "BellApp-1.0.msi" file. It will now install the application to your computer. There will be no message stating that the application was successfully installed, instead the installer will simply close once done.
+Open the "TheBellApp-1.1.0.msi" file. It will now install the application to your computer. There will be no message stating that the application was successfully installed, instead the installer will simply close once done.
 
-Click on the Start button and search for "BellApp". If the application was successfully installed, it will appear in the search results.
+Click on the Start button and search for "TheBellApp". If the application is not shown in your search results, navigate to "C:\Program Files\TheBellApp-1.1.0" and open the file "TheBellApp-1.1.0.exe".
 
-![](https://github.com/space-ninja-x/The-Bell-App/blob/main/Screenshots/Installing.gif)
+![](https://github.com/imran-2003/The-Bell-App/blob/version1.0.0/Screenshots/Installing.gif)
