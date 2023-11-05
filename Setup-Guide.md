@@ -1,4 +1,4 @@
-Download the Windows installer for the latest version (v1.1.0) [here](https://drive.google.com/file/d/1VWsGlfR1uAG4j5ywemoWEFT3_TxbBUMZ/view).
+Download the Windows installer for the latest version (v1.1.0) [here](https://drive.google.com/file/d/1Z01Lhm3QWc-jZEG5g5b-Qmu8FKY9iq5e/view?usp=drive_link).
 
 Once downloaded, navigate to the folder in your computer you saved the installer to (eg: C:\Users\Admin\Downloads) or simply search for "TheBellApp-1.1.0.msi".
 
